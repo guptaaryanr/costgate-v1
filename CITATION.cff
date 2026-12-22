@@ -2,10 +2,13 @@ cff-version: 1.2.0
 message: "If you use Costgate in research or publication, please cite it using this metadata."
 title: "Costgate"
 version: "1.0.0"
+date-released: "2026-05-12"
+doi: "10.5281/zenodo.20148498"
 abstract: "CI-native LLM inference cost regression testing framework."
 authors:
   - family-names: "Gupta"
     given-names: "Aryan"
+    orcid: "https://orcid.org/0009-0001-8179-5145"
 license: "MIT"
 repository-code: "https://github.com/guptaaryanr/costgate-v1"
 keywords:
